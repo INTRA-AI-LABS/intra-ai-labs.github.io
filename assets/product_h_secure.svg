@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="256" height="256">
+  <!-- H-SECURE / H-VAULT -->
+  <polygon points="60,18 96,39 96,81 60,102 24,81 24,39" fill="none" stroke="#15191C" stroke-width="8" stroke-linejoin="miter"/>
+  <rect x="50" y="50" width="20" height="20" transform="rotate(45 60 60)" fill="#0B5D4F"/>
+</svg>

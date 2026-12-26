@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="256" height="256">
+  <!-- INTRA HOME -->
+  <path d="M24 54 L60 22 L96 54 L84 54 L60 32 L36 54 Z" fill="#0B5D4F"/>
+  <path d="M34 58 L34 94 L86 94 L86 58" fill="none" stroke="#15191C" stroke-width="8"/>
+  <rect x="52" y="64" width="16" height="16" transform="rotate(45 60 72)" fill="#188F7A"/>
+</svg>

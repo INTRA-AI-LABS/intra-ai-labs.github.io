@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- INTRA AI LABS - Awatar GitHub 512x512 -->
+  <rect width="512" height="512" rx="96" fill="#15191C"/>
+  <g transform="translate(64, 64) scale(3.2)">
+    <path d="M28 42 L60 22 L92 42 L76 52 L60 42 L44 52 Z" fill="#FFFFFF"/>
+    <path d="M92 78 L60 98 L28 78 L44 68 L60 78 L76 68 Z" fill="#188F7A"/>
+    <rect x="52" y="52" width="16" height="16" transform="rotate(45 60 60)" fill="#FFFFFF"/>
+  </g>
+</svg>
