@@ -4,3 +4,12 @@
 
 /* V2.1 */
 .signal{opacity:0}@keyframes signal{0%,24.9%{opacity:0}25%{opacity:1}55%,100%{opacity:0}}.feature{align-items:center}.feature>div>p:first-child{margin-top:0}.founder-layout{display:grid;grid-template-columns:minmax(90px,130px) minmax(0,1fr);gap:18px;align-items:start}.founder-layout .portrait{width:100%;margin:0;aspect-ratio:3/4;object-fit:cover}.founder-bio h3{margin:8px 0}.founder-bio p{margin:6px 0 12px}.legal-panel{margin-top:12px;border:1px solid var(--line);border-radius:6px;padding:10px 14px}.legal-panel summary{cursor:pointer;color:var(--accent);font-weight:600}.legal-panel p{font-size:13px;color:var(--muted);margin:12px 0 0}.legal-panel summary:focus-visible{outline:2px solid var(--accent)}@media(max-width:380px){.founder-layout{grid-template-columns:1fr}.founder-layout .portrait{max-width:130px}}@media(prefers-reduced-motion:reduce){.signal{opacity:0}}
+
+/* INTRA TERMINAL FIX START */
+footer .terminal {
+    align-self: flex-start !important;
+    height: fit-content !important;
+    min-height: 0 !important;
+    flex-grow: 0 !important;
+}
+/* INTRA TERMINAL FIX END */
