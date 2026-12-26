@@ -1,10 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" width="840" height="200">
-  <g transform="translate(15, 10) scale(0.66)">
-    <path d="M28 42 L60 22 L92 42 L76 52 L60 42 L44 52 Z" fill="#FFFFFF"/>
-    <path d="M92 78 L60 98 L28 78 L44 68 L60 78 L76 68 Z" fill="#188F7A"/>
-    <rect x="52" y="52" width="16" height="16" transform="rotate(45 60 60)" fill="#0B5D4F"/>
+<svg xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 420 100" width="840" height="200"
+    role="img" aria-label="INTRA AI LAB">
+
+  <g transform="translate(15,10) scale(0.66)">
+    <path d="M28 42 L60 22 L92 42 L76 52 L60 42 L44 52 Z"
+          fill="#FFFFFF"/>
+    <path d="M92 78 L60 98 L28 78 L44 68 L60 78 L76 68 Z"
+          fill="#188F7A"/>
+    <rect x="52" y="52" width="16" height="16"
+          transform="rotate(45 60 60)"
+          fill="#0B5D4F"/>
   </g>
-  <text x="115" y="52" font-family="Space Grotesk, Inter, sans-serif" font-weight="600" font-size="31" letter-spacing="2" fill="#FFFFFF">INTRA<tspan fill="#188F7A" font-weight="400"><tspan xml:space="preserve"> AI LAB</tspan></tspan></text>
-  <line x1="115" y1="62" x2="365" y2="62" stroke="#2D3439" stroke-width="1"/>
-  <text x="115" y="79" font-family="Inter, sans-serif" font-weight="400" font-size="13" letter-spacing="4" fill="#8A9499">RESEARCH &amp; TECHNOLOGY</text>
+
+  <g font-family="Arial, sans-serif" font-size="31">
+    <text x="115" y="52"
+          font-weight="700"
+          textLength="103" lengthAdjust="spacing"
+          fill="#FFFFFF">INTRA</text>
+
+    <text x="230.8" y="52"
+          font-weight="400"
+          textLength="30" lengthAdjust="spacing"
+          fill="#188F7A">AI</text>
+
+    <text x="282" y="52"
+          font-weight="400"
+          textLength="66" lengthAdjust="spacing"
+          fill="#188F7A">LAB</text>
+  </g>
+
+  <line x1="115" y1="62" x2="348" y2="62"
+        stroke="#384247" stroke-width="1"/>
+
+  <text x="115" y="79"
+        font-family="Arial, sans-serif"
+        font-weight="400" font-size="13"
+        textLength="233" lengthAdjust="spacing"
+        fill="#929DA3">RESEARCH &amp; TECHNOLOGY</text>
+
 </svg>
