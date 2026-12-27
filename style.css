@@ -13,3 +13,16 @@ footer .terminal {
     flex-grow: 0 !important;
 }
 /* INTRA TERMINAL FIX END */
+
+/* INTRA radar control: overlay, no layout change */
+.diagram{position:relative}
+.radar-toggle[hidden]{display:none}
+.diagram .radar-toggle{position:absolute;bottom:10px;left:10px;display:grid;gap:4px;width:56px;padding:0;border:0;border-radius:0;background:transparent;color:var(--accent);font-family:ui-monospace,monospace;cursor:pointer;line-height:1}
+.diagram .radar-toggle[hidden]{display:none}
+.radar-label{font-size:12px;font-weight:700;letter-spacing:3px;text-align:center;padding-left:3px}
+.radar-track{display:grid;grid-template-columns:1fr 1fr;border:1px solid #427b50;padding:2px;background:#0b1810;color:#91b49a;font-size:8px;font-weight:700;line-height:12px;text-align:center}
+.radar-toggle[aria-checked="false"] .radar-track span:first-child,.radar-toggle[aria-checked="true"] .radar-track span:last-child{background:#79ff94;color:#050b07}
+.radar-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.diagram[data-radar="off"] .sweep,.diagram[data-radar="off"] .signal{animation:none;visibility:hidden}
+.diagram[data-radar="on"] .sweep{animation:scan 10s linear infinite}
+.diagram[data-radar="on"] .signal{animation:signal 10s linear infinite}
