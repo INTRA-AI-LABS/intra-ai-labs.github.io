@@ -1,0 +1,20 @@
+{
+  "github:INTRA-AI-LABS/intra-audio-fix": [
+    {
+      "date": "2026-12-26",
+      "tag": "v1.1.0",
+      "url": "https://github.com/INTRA-AI-LABS/intra-audio-fix/releases/tag/v1.1.0"
+    }
+  ],
+  "orcid": [
+    "10.5281/zenodo.25661100"
+  ],
+  "zenodo:25661100": {
+    "authors": [
+      "Snopek, Norbert"
+    ],
+    "date": "2026-12-26",
+    "doi": "10.5281/zenodo.25661100",
+    "title": "INTRA AUDIO FIX"
+  }
+}
