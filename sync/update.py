@@ -4,12 +4,21 @@ config=json.loads((root/'sync/allowlist.json').read_text())
 cache=root/'sync/cache.json'
 data=json.loads(cache.read_text()) if cache.exists() else {}
 errors=[]
+report=[]
 def fetch(url, accept='application/json'):
     req=urllib.request.Request(url,headers={'Accept':accept,'User-Agent':'INTRA-SYNC/1.0'})
     with urllib.request.urlopen(req,timeout=30) as r: return json.load(r)
 def update(key,fn):
-    try: data[key]=fn()
-    except Exception as e: errors.append(key); print(f'WARNING {key}: {e}',file=sys.stderr)
+    old=data.get(key)
+    try:
+        value=fn()
+        data[key]=value
+        count=len(value) if isinstance(value,list) else 1
+        report.append((key,'OK',count,'changed' if old!=value else 'unchanged'))
+    except Exception as exc:
+        errors.append(key)
+        report.append((key,'ERROR',0,'cached' if old is not None else 'no cache'))
+        print(f'WARNING {key}: {exc}',file=sys.stderr)
 def releases(repo):
     assert re.fullmatch(r'INTRA-AI-LABS/[A-Za-z0-9_.-]+',repo)
     base='https://api.github.com/repos/'+repo
@@ -58,4 +67,12 @@ for lang,path in [('en',root/'index.html'),('pl',root/'pl/index.html')]:
             pos=m.end()-len('</section>'); text=text[:pos]+block+text[pos:]
     path.write_text(text)
 if errors: print('Sources unavailable; retained approved cached values:',', '.join(errors))
+lines=['## INTRA SYNC v1.1','', '| Source | Status | Records | Result |','|---|---|---:|---|']
+for key,status,count,result in report:
+    lines.append(f'| {key} | {status} | {count} | {result} |')
+lines += ['',f'**Source status: {"PARTIAL" if errors and len(errors)<len(report) else "ERROR" if errors else "SUCCESS"}**']
+if errors: lines.append('Source failure: workflow retains previous committed content.')
+print('\n'.join(lines))
+if os.environ.get('GITHUB_STEP_SUMMARY'):
+    with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write('\n'.join(lines)+'\n')
 if errors: sys.exit(2)
